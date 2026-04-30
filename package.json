@@ -1,0 +1,6 @@
+{
+  "name": "shop-catalog-sync",
+  "version": "1.0.0",
+  "description": "API for syncing store catalog items",
+  "private": true
+}

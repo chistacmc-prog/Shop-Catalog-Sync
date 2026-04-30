@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "shop-catalog-api",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/catalog" }
+  ]
+}
